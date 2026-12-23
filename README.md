@@ -75,7 +75,7 @@ html += honeypotLink("https://你的網域/c/收件人代碼?u=https://example.c
 
 ### 4. WordPress 外掛版
 
-想直接放在自己的 WordPress 網站上，可以用「澄熠 LUCEVO・AI 工具箱」外掛：上傳、啟用就會自動建立 `/email-click-checker/` 工具頁（電子報點擊檢查），頁面可在 Elementor 逐區塊改字，並內建 Rank Math SEO 與 schema。同一支外掛也包含 AI 自動化檢測、電子報範本產生器、電子報點擊檢查三個工具，在「設定 → LUCEVO 工具箱」分三個分頁各自開關與設定。
+想直接放在自己的 WordPress 網站上，可以用「澄好 AutoHao・AI 工具箱」外掛：上傳、啟用就會自動建立 `/email-click-checker/` 工具頁（電子報點擊檢查），頁面可在 Elementor 逐區塊改字，並內建 Rank Math SEO 與 schema。同一支外掛也包含 AI 自動化檢測、電子報範本產生器、電子報點擊檢查三個工具，在「設定 → AutoHao 工具箱」分三個分頁各自開關與設定。
 
 線上版：[電子報點擊檢查](https://ai.hostswp.com/email-click-checker/)
 
@@ -128,4 +128,4 @@ html += honeypotLink("https://你的網域/c/收件人代碼?u=https://example.c
 
 ## 授權
 
-MIT License。由 [澄熠 LUCEVO｜AI 自動化工作流規劃](https://ai.hostswp.com/) 製作與維護。
+MIT License。由 [澄好 AutoHao｜AI 自動化工作流規劃](https://ai.hostswp.com/) 製作與維護。
